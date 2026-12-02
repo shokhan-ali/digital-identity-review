@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "digital-identity-review"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/shokhan-ali/digital-identity-review"
+authors:
+  - family-names: Omar
+    given-names: Shokhan Ali
+    email: shokhan.omar@spu.edu.iq
+    affiliation: "Dukan Technical Institute, Sulaimani Polytechnic University"
+preferred-citation:
+  type: article
+  title: "Digital Identity in the Age of Artificial Intelligence: A Critical Review of Decentralized Identity, Privacy, and Trust Frameworks"
+  authors:
+    - family-names: Omar
+      given-names: Shokhan Ali
+  year: 2026
